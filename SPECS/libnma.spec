@@ -5,9 +5,9 @@
 %global mbp_version           0.20090602
 %global old_libnma_version    1.8.27
 
-%global rpm_version 1.8.32
-%global real_version 1.8.32
-%global release_version 1
+%global rpm_version 1.8.36
+%global real_version 1.8.36
+%global release_version 2
 
 %global real_version_major %(printf '%s' '%{real_version}' | sed -n 's/^\\([1-9][0-9]*\\.[1-9][0-9]*\\)\\.[1-9][0-9]*$/\\1/p')
 
@@ -146,6 +146,14 @@ files to be used for integrating GUI tools with NetworkManager.
 
 
 %changelog
+* Fri Mar 25 2022 Ana Cabral <acabral@redhat.com> - 1.8.36-2
+- Rebuilt
+
+* Fri Mar 25 2022 Ana Cabral <acabral@redhat.com> - 1.8.36-1
+- Update to 1.8.36 release (rh #2062686)
+- Include OWE wireless security (rh #2060327)
+- Fix OWE wireless security entry in Hidden Networks dialog (rh #2057514)
+
 * Fri Aug 20 2021 Thomas Haller <thaller@redhat.com> - 1.8.32-1
 - Update to 1.8.32 release (rh #1996011)
 
